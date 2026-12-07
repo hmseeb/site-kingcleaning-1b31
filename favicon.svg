@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="King Cleaning">
+  <rect width="64" height="64" rx="12" fill="#0f2b24"/>
+  <g fill="#c58a21">
+    <path d="M10 44h44l-4-23.5-11 9.4L32 13l-6.8 16.9-11-9.4L10 44z"/>
+    <rect x="10" y="47.5" width="44" height="6" rx="2.4"/>
+  </g>
+</svg>
