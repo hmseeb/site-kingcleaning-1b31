@@ -4,6 +4,11 @@
       "source": "/admin",
       "destination": "https://vision.leadrai.com/site-admin/site-a92f9aa01d1bbd0338e39a380183daf7e769",
       "permanent": false
+    },
+    {
+      "source": "/review",
+      "destination": "https://vision.leadrai.com/r/fCbbTb0kOvgGHgxeI2kUyxycpaYBOM84l9W6HIrrEAc",
+      "permanent": false
     }
   ]
 }
