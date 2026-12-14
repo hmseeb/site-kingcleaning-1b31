@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 550">
+  <defs>
+    <clipPath id="arch"><path d="M64 494V270a238 238 0 0 1 476 0v224z"/></clipPath>
+    <path id="spark" d="M0-40Q2-2 32 0 2 2 0 40-2 2-32 0-2-2 0-40" fill="#fff"/>
+  </defs>
+  <g clip-path="url(#arch)">
+    <rect width="640" height="550" fill="#9edeea"/>
+    <circle cx="365" cy="150" r="78" fill="#ffe28a"/>
+    <path fill="#58bba0" d="M0 275Q44 88 160 198T370 242T640 131V550H0z"/>
+    <path fill="#147969" d="M0 210Q91 199 193 277T412 244T640 263V550H0z"/>
+    <path stroke="white" stroke-width="16" d="M298 0v510M0 216h600"/>
+    <path fill="#fff7db" d="M0 400h640v150H0z"/>
+  </g>
+  <ellipse cx="319" cy="498" rx="286" ry="23" fill="#b4dace"/>
+  <g fill="#fff" stroke="#164958" stroke-width="5">
+    <rect x="73" y="405" width="284" height="92" rx="42"/>
+    <rect x="98" y="330" width="260" height="76" rx="38"/>
+    <rect x="141" y="260" width="217" height="70" rx="35"/>
+    <path d="M323 296H184M323 370H135M323 450H114" stroke="#aacdc8"/>
+    <path fill="#ffcb55" d="M203 262v68h55v-68zM170 330v75h55v-75zM151 406v90h55v-90z"/>
+    <path fill="#41bfa2" d="M405 235h67v57q0 16 28 37 30 22 30 63v105H370V382q0-34 23-62 12-14 12-40z"/>
+    <path fill="#164958" d="M404 235l-26-48h-51v-34h135l31 40-24 42zM378 192q-5 47-37 65l18-64z"/>
+    <circle cx="451" cy="405" r="48"/>
+  </g>
+  <path fill="#164958" d="M415 388l18 11 17-25 17 25 18-11-9 37h-52z"/>
+  <use href="#spark" x="172" y="145"/><use href="#spark" x="505" y="233"/>
+  <use href="#spark" transform="translate(217 94) scale(.6)"/>
+</svg>
